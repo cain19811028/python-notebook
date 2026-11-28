@@ -3,10 +3,10 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 104969 | 10405 | 2026-11-18 19:13:45 |
-| [django](https://github.com/django/django) | 91727 | 35009 | 2026-11-27 08:37:28 |
-| [flask](https://github.com/pallets/flask) | 75181 | 17297 | 2026-10-30 15:05:20 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22172 | 5626 | 2026-11-27 21:25:01 |
+| [fastapi](https://github.com/fastapi/fastapi) | 104975 | 10412 | 2026-11-18 19:13:45 |
+| [django](https://github.com/django/django) | 91726 | 35015 | 2026-11-27 08:37:28 |
+| [flask](https://github.com/pallets/flask) | 75183 | 17300 | 2026-10-30 15:05:20 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22179 | 5625 | 2026-11-27 21:25:01 |
 | [sanic](https://github.com/sanic-org/sanic) | 18638 | 1622 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
@@ -19,18 +19,18 @@
 ## GraphQL Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [graphene](https://github.com/graphql-python/graphene) | 8240 | 822 | 2024-11-09 20:43:17 |
+| [graphene](https://github.com/graphql-python/graphene) | 8240 | 821 | 2024-11-09 20:43:17 |
 
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 14784 | 3825 | 2026-11-28 13:13:20 |
+| [pytest](https://github.com/pytest-dev/pytest) | 14787 | 3832 | 2026-11-28 19:31:30 |
 | [nose2](https://github.com/nose-devs/nose2) | 830 | 140 | 2026-11-23 17:13:27 |
 
 ## GUI Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [kivy](https://github.com/kivy/kivy) | 19029 | 3144 | 2026-11-25 08:38:28 |
+| [kivy](https://github.com/kivy/kivy) | 19029 | 3143 | 2026-11-25 08:38:28 |
 | [flexx](https://github.com/flexxui/flexx) | 3324 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-11-28T16:00:20*
+*Update Date: 2026-11-28T20:00:21*
