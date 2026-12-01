@@ -3,18 +3,18 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 105138 | 10416 | 2026-11-18 19:13:45 |
-| [django](https://github.com/django/django) | 91850 | 35008 | 2026-11-30 20:07:49 |
-| [flask](https://github.com/pallets/flask) | 75340 | 17319 | 2026-10-30 15:05:20 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22182 | 5634 | 2026-11-30 17:16:57 |
+| [fastapi](https://github.com/fastapi/fastapi) | 105143 | 10418 | 2026-12-01 11:24:11 |
+| [django](https://github.com/django/django) | 91854 | 35011 | 2026-11-30 20:07:49 |
+| [flask](https://github.com/pallets/flask) | 75347 | 17323 | 2026-10-30 15:05:20 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22181 | 5634 | 2026-11-30 17:16:57 |
 | [sanic](https://github.com/sanic-org/sanic) | 18637 | 1624 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [scrapy](https://github.com/scrapy/scrapy) | 65715 | 12187 | 2026-11-27 13:44:46 |
+| [scrapy](https://github.com/scrapy/scrapy) | 65722 | 12186 | 2026-11-27 13:44:46 |
 | [pyspider](https://github.com/binux/pyspider) | 16741 | 3603 | 2020-08-02 17:34:20 |
-| [webmagic](https://github.com/code4craft/webmagic) | 11653 | 4079 | 2025-07-04 13:08:16 |
+| [webmagic](https://github.com/code4craft/webmagic) | 11652 | 4079 | 2025-07-04 13:08:16 |
 
 ## GraphQL Framework
 | Project Name | Stars | Forks | Last Commit |
@@ -24,13 +24,13 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 14815 | 3850 | 2026-11-30 22:58:12 |
-| [nose2](https://github.com/nose-devs/nose2) | 830 | 140 | 2026-11-23 17:13:27 |
+| [pytest](https://github.com/pytest-dev/pytest) | 14816 | 3850 | 2026-11-30 22:58:12 |
+| [nose2](https://github.com/nose-devs/nose2) | 830 | 141 | 2026-11-23 17:13:27 |
 
 ## GUI Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [kivy](https://github.com/kivy/kivy) | 19029 | 3143 | 2026-11-30 15:14:57 |
+| [kivy](https://github.com/kivy/kivy) | 19029 | 3145 | 2026-11-30 15:14:57 |
 | [flexx](https://github.com/flexxui/flexx) | 3324 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-12-01T08:00:21*
+*Update Date: 2026-12-01T12:00:21*
