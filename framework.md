@@ -3,10 +3,10 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 105307 | 10379 | 2026-12-09 10:56:40 |
-| [django](https://github.com/django/django) | 91293 | 35033 | 2026-12-09 18:55:07 |
-| [flask](https://github.com/pallets/flask) | 74700 | 17335 | 2026-10-30 15:05:20 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22184 | 5641 | 2026-12-09 19:38:59 |
+| [fastapi](https://github.com/fastapi/fastapi) | 105311 | 10379 | 2026-12-09 10:56:40 |
+| [django](https://github.com/django/django) | 91289 | 35034 | 2026-12-09 23:04:47 |
+| [flask](https://github.com/pallets/flask) | 74698 | 17335 | 2026-10-30 15:05:20 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22183 | 5642 | 2026-12-09 20:14:07 |
 | [sanic](https://github.com/sanic-org/sanic) | 18635 | 1625 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
@@ -24,7 +24,7 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 14951 | 3850 | 2026-12-09 14:44:54 |
+| [pytest](https://github.com/pytest-dev/pytest) | 14948 | 3850 | 2026-12-09 20:13:22 |
 | [nose2](https://github.com/nose-devs/nose2) | 829 | 141 | 2026-12-03 16:22:09 |
 
 ## GUI Framework
@@ -33,4 +33,4 @@
 | [kivy](https://github.com/kivy/kivy) | 19034 | 3152 | 2026-12-09 13:51:05 |
 | [flexx](https://github.com/flexxui/flexx) | 3322 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-12-09T20:00:21*
+*Update Date: 2026-12-10T00:00:21*
