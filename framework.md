@@ -4,15 +4,15 @@
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
 | [fastapi](https://github.com/fastapi/fastapi) | 105350 | 10384 | 2026-12-11 22:44:10 |
-| [django](https://github.com/django/django) | 91307 | 34892 | 2026-12-12 14:53:47 |
-| [flask](https://github.com/pallets/flask) | 74614 | 17345 | 2026-10-30 15:05:20 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22184 | 5642 | 2026-12-09 20:14:07 |
-| [sanic](https://github.com/sanic-org/sanic) | 18636 | 1628 | 2026-05-31 19:29:09 |
+| [django](https://github.com/django/django) | 91308 | 34892 | 2026-12-12 14:53:47 |
+| [flask](https://github.com/pallets/flask) | 74615 | 17346 | 2026-10-30 15:05:20 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22184 | 5643 | 2026-12-09 20:14:07 |
+| [sanic](https://github.com/sanic-org/sanic) | 18636 | 1629 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [scrapy](https://github.com/scrapy/scrapy) | 65872 | 12203 | 2026-12-03 06:00:45 |
+| [scrapy](https://github.com/scrapy/scrapy) | 65877 | 12204 | 2026-12-03 06:00:45 |
 | [pyspider](https://github.com/binux/pyspider) | 16733 | 3599 | 2020-08-02 17:34:20 |
 | [webmagic](https://github.com/code4craft/webmagic) | 11647 | 4078 | 2025-07-04 13:08:16 |
 
@@ -24,7 +24,7 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 14949 | 3867 | 2026-12-12 13:28:44 |
+| [pytest](https://github.com/pytest-dev/pytest) | 14952 | 3871 | 2026-12-12 13:28:44 |
 | [nose2](https://github.com/nose-devs/nose2) | 829 | 141 | 2026-12-03 16:22:09 |
 
 ## GUI Framework
@@ -33,4 +33,4 @@
 | [kivy](https://github.com/kivy/kivy) | 19033 | 3151 | 2026-12-12 17:52:09 |
 | [flexx](https://github.com/flexxui/flexx) | 3322 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-12-12T20:00:21*
+*Update Date: 2026-12-13T00:00:21*
