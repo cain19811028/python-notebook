@@ -3,16 +3,16 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 105602 | 10359 | 2026-12-24 13:03:12 |
-| [django](https://github.com/django/django) | 90230 | 34473 | 2026-12-22 17:42:47 |
-| [flask](https://github.com/pallets/flask) | 73647 | 17383 | 2026-10-30 15:05:20 |
+| [fastapi](https://github.com/fastapi/fastapi) | 105608 | 10361 | 2026-12-24 13:03:12 |
+| [django](https://github.com/django/django) | 90231 | 34473 | 2026-12-22 17:42:47 |
+| [flask](https://github.com/pallets/flask) | 73651 | 17385 | 2026-10-30 15:05:20 |
 | [tornado](https://github.com/tornadoweb/tornado) | 22202 | 5661 | 2026-12-23 15:24:35 |
-| [sanic](https://github.com/sanic-org/sanic) | 18636 | 1632 | 2026-05-31 19:29:09 |
+| [sanic](https://github.com/sanic-org/sanic) | 18637 | 1632 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [scrapy](https://github.com/scrapy/scrapy) | 66008 | 12238 | 2026-12-22 14:14:35 |
+| [scrapy](https://github.com/scrapy/scrapy) | 66010 | 12238 | 2026-12-22 14:14:35 |
 | [pyspider](https://github.com/binux/pyspider) | 16731 | 3597 | 2020-08-02 17:34:20 |
 | [webmagic](https://github.com/code4craft/webmagic) | 11648 | 4072 | 2026-12-22 05:34:42 |
 
@@ -24,13 +24,13 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 15031 | 3888 | 2026-12-24 10:35:12 |
+| [pytest](https://github.com/pytest-dev/pytest) | 15033 | 3890 | 2026-12-24 18:27:29 |
 | [nose2](https://github.com/nose-devs/nose2) | 829 | 141 | 2026-12-03 16:22:09 |
 
 ## GUI Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [kivy](https://github.com/kivy/kivy) | 19031 | 3161 | 2026-12-24 08:09:32 |
+| [kivy](https://github.com/kivy/kivy) | 19031 | 3161 | 2026-12-24 19:37:45 |
 | [flexx](https://github.com/flexxui/flexx) | 3322 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-12-24T16:00:21*
+*Update Date: 2026-12-24T20:00:21*
