@@ -3,17 +3,17 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 105578 | 10355 | 2026-12-22 21:11:46 |
-| [django](https://github.com/django/django) | 90213 | 34471 | 2026-12-22 17:42:47 |
-| [flask](https://github.com/pallets/flask) | 73629 | 17382 | 2026-10-30 15:05:20 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22202 | 5659 | 2026-12-23 15:24:35 |
+| [fastapi](https://github.com/fastapi/fastapi) | 105589 | 10357 | 2026-12-22 21:11:46 |
+| [django](https://github.com/django/django) | 90223 | 34472 | 2026-12-22 17:42:47 |
+| [flask](https://github.com/pallets/flask) | 73642 | 17383 | 2026-10-30 15:05:20 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22202 | 5661 | 2026-12-23 15:24:35 |
 | [sanic](https://github.com/sanic-org/sanic) | 18636 | 1632 | 2026-05-31 19:29:09 |
 
 ## Crawler Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [scrapy](https://github.com/scrapy/scrapy) | 66003 | 12238 | 2026-12-22 14:14:35 |
-| [pyspider](https://github.com/binux/pyspider) | 16733 | 3597 | 2020-08-02 17:34:20 |
+| [scrapy](https://github.com/scrapy/scrapy) | 66008 | 12239 | 2026-12-22 14:14:35 |
+| [pyspider](https://github.com/binux/pyspider) | 16731 | 3597 | 2020-08-02 17:34:20 |
 | [webmagic](https://github.com/code4craft/webmagic) | 11648 | 4072 | 2026-12-22 05:34:42 |
 
 ## GraphQL Framework
@@ -24,13 +24,13 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [pytest](https://github.com/pytest-dev/pytest) | 15027 | 3883 | 2026-12-24 06:47:24 |
+| [pytest](https://github.com/pytest-dev/pytest) | 15030 | 3887 | 2026-12-24 10:35:12 |
 | [nose2](https://github.com/nose-devs/nose2) | 829 | 141 | 2026-12-03 16:22:09 |
 
 ## GUI Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [kivy](https://github.com/kivy/kivy) | 19029 | 3160 | 2026-12-24 02:21:33 |
+| [kivy](https://github.com/kivy/kivy) | 19029 | 3161 | 2026-12-24 08:09:32 |
 | [flexx](https://github.com/flexxui/flexx) | 3322 | 254 | 2026-09-28 07:53:03 |
 
-*Update Date: 2026-12-24T08:00:21*
+*Update Date: 2026-12-24T12:00:20*
